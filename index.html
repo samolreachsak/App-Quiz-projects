@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quiz Application</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>Quiz Application</header>
+<main id="app">Loading questions…</main>
+<footer>Quiz Application, a final project</footer>
+<script>
+const app = document.getElementById("app");
+const KEY = "quizHistory";
+let bank = {}, player = "";
+try { player = localStorage.getItem("quizUser") || ""; } catch {}
+
+// Build elements with textContent, so question text is never read as HTML
+function el(tag, text, props = {}) {
+  return Object.assign(document.createElement(tag), { textContent: text }, props);
+}
+const button = (text, onclick, className = "") => el("button", text, { onclick, className, type: "button" });
+const stack = (items) => { const d = el("div", "", { className: "stack" }); d.append(...items); return d; };
+const show = (...nodes) => app.replaceChildren(...nodes);
+
+function loadHistory() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; }
+}
+
+function setUser(name) {
+  player = name;
+  try { name ? localStorage.setItem("quizUser", name) : localStorage.removeItem("quizUser"); } catch {}
+}
+
+function updateHeader() {
+  const bar = document.querySelector("header");
+  bar.replaceChildren(el("span", "Quiz Application"));
+  if (!player) return;
+  const nav = el("nav", "", { ariaLabel: "Main" });
+  nav.append(button("Home", home), button("History", showHistory), button("Sign out", () => { setUser(""); home(); }));
+  bar.append(nav);
+}
+
+function home() {
+  updateHeader();
+  player ? dashboard() : signIn();
+}
+
+function signIn() {
+  const input = el("input", "", { id: "name", placeholder: "Your name", maxLength: 40, autocomplete: "name" });
+  const error = el("p", "", { role: "alert" });
+  const submit = () => {
+    const name = input.value.trim();
+    if (!name) { error.textContent = "Enter your name to sign in."; input.focus(); return; }
+    setUser(name);
+    home();
+  };
+  input.onkeydown = (e) => { if (e.key === "Enter") submit(); };
+
+  const intro = el("div", "", { className: "intro" });
+  intro.append(el("h2", "Test your knowledge"), el("p", "Pick a category, answer up to 10 questions and track your scores."));
+  const panel = el("div", "");
+  panel.append(el("h1", "Sign in"), el("label", "Name", { htmlFor: "name" }), input, error,
+    button("Sign in", submit, "primary wide"));
+  const wrap = el("div", "", { className: "signin" });
+  wrap.append(intro, panel);
+  show(wrap);
+}
+
+function dashboard() {
+  const names = Object.keys(bank).filter((n) => bank[n].length);
+  const mine = loadHistory().filter((r) => r.name === player);
+  const best = mine.length ? Math.max(...mine.map((r) => r.percentage)) + "%" : "none yet";
+
+  const score = el("div", "", { className: "score" });
+  score.append(el("h1", `Hi, ${player}`), el("p", `Quizzes taken: ${mine.length}. Best score: ${best}.`));
+  if (names.length) score.append(button("Surprise me", () => runQuiz(shuffle(names)[0])));
+
+  const tiles = el("div", "", { className: "tiles" });
+  const draw = (term = "") => {
+    const found = names.filter((n) => n.toLowerCase().includes(term.trim().toLowerCase()));
+    tiles.replaceChildren(...(found.length
+      ? found.map((n) => button(`${n}\n${bank[n].length} questions`, () => runQuiz(n)))
+      : [el("p", "No category matches your search.")]));
+  };
+  const search = el("input", "", { type: "search", placeholder: "Search categories", ariaLabel: "Search categories" });
+  search.oninput = () => draw(search.value);
+  draw();
+
+  const wrap = el("div", "", { className: "home" });
+  wrap.append(score, el("h2", "Categories"), search, tiles);
+  show(wrap);
+}
+
+function shuffle(list) {
+  const a = [...list];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function runQuiz(category) {
+  const questions = shuffle(bank[category]).slice(0, 10);
+  let index = 0, correct = 0;
+
+  function ask() {
+    const q = questions[index];
+    const feedback = el("p", "", { role: "status" });
+    const next = button(index + 1 < questions.length ? "Next question" : "See result", () => {
+      index++;
+      index < questions.length ? ask() : finish(category, correct, questions.length);
+    }, "primary");
+    next.hidden = true;
+
+    const options = q.options.map((text, i) => button(text, () => {
+      const answer = "ABCD".indexOf(q.answer);
+      options.forEach((b) => (b.disabled = true));
+      options[answer]?.classList.add("right");
+      if (i === answer) { correct++; feedback.textContent = "Correct!"; }
+      else { options[i].classList.add("wrong"); feedback.textContent = `Wrong! The correct answer is ${q.answer}.`; }
+      next.hidden = false;
+      next.focus();
+    }));
+
+    show(el("p", `${category}: question ${index + 1} of ${questions.length}. Score: ${correct}`),
+      el("progress", "", { max: questions.length, value: index + 1, ariaLabel: "Quiz progress" }), el("h2", q.question), stack(options), feedback, next);
+  }
+  ask();
+}
+
+function finish(category, correct, total) {
+  const percentage = total ? Math.round((correct / total) * 1000) / 10 : 0;
+  const message = percentage >= 90 ? "Excellent!" : percentage >= 70 ? "Good job!"
+    : percentage >= 50 ? "Keep practicing." : "Review the material and try again.";
+  const history = [...loadHistory(), { name: player, category, correct, total, percentage }];
+  try { localStorage.setItem(KEY, JSON.stringify(history)); } catch {}
+
+  show(el("h1", message),
+    el("p", `${player}, your score is ${correct}/${total} (${percentage}%).`),
+    stack([button("Play again", home, "primary"), button("View history", showHistory), button("Home", home)]));
+}
+
+function showHistory() {
+  const history = loadHistory().filter((r) => r.name === player);
+  const list = el("ol", "");
+  list.append(...history.map((r) => el("li", `${r.name}, ${r.category}: ${r.correct}/${r.total} (${r.percentage}%)`)));
+  show(el("h1", "Quiz history"), history.length ? list : el("p", "No quiz attempts yet."), button("Back", home));
+}
+
+fetch("questions.json")
+  .then((res) => { if (!res.ok) throw new Error(); return res.json(); })
+  .then((data) => { bank = data; home(); })
+  .catch(() => { app.textContent = "Couldn't load questions.json. Put it in the same folder as index.html and open the page through a web server."; });
+</script>
+</body>
+</html>
