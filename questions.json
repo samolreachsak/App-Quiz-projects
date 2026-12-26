@@ -1,0 +1,1012 @@
+{
+  "Hardware & Software": [
+    {
+      "question": "Which firmware starts the hardware when a computer is switched on?",
+      "options": [
+        "A. Antivirus",
+        "B. BIOS / UEFI",
+        "C. Compiler",
+        "D. Web browser"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which is the fastest type of memory?",
+      "options": [
+        "A. SSD",
+        "B. USB flash drive",
+        "C. Hard disk",
+        "D. CPU cache"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which component connects all the other parts of a computer together?",
+      "options": [
+        "A. Motherboard",
+        "B. Cooling fan",
+        "C. Graphics card",
+        "D. Power supply"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What is the main job of a GPU?",
+      "options": [
+        "A. Connecting to the internet",
+        "B. Storing files",
+        "C. Rendering graphics",
+        "D. Supplying power"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "How many bits are in one byte?",
+      "options": [
+        "A. 8",
+        "B. 2",
+        "C. 16",
+        "D. 4"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What do we call software designed to harm a computer?",
+      "options": [
+        "A. Firmware",
+        "B. Freeware",
+        "C. Middleware",
+        "D. Malware"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which of these is open-source software?",
+      "options": [
+        "A. Windows",
+        "B. Photoshop",
+        "C. macOS",
+        "D. Linux"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which of these is an output device?",
+      "options": [
+        "A. Mouse",
+        "B. Monitor",
+        "C. Scanner",
+        "D. Microphone"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "In binary terms, how many bytes are in 1 KB?",
+      "options": [
+        "A. 1024",
+        "B. 512",
+        "C. 1000",
+        "D. 100"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is secondary (permanent) storage?",
+      "options": [
+        "A. CPU register",
+        "B. USB flash drive",
+        "C. RAM",
+        "D. Cache"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "CPU speed is commonly measured in:",
+      "options": [
+        "A. GB",
+        "B. GHz",
+        "C. Pixels",
+        "D. Watts"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which component is known as the 'brain' of the computer?",
+      "options": [
+        "A. CPU",
+        "B. Hard drive",
+        "C. Power supply",
+        "D. RAM"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is system software?",
+      "options": [
+        "A. Operating system",
+        "B. Word processor",
+        "C. Web browser",
+        "D. Spreadsheet"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which software is used to view websites?",
+      "options": [
+        "A. Compiler",
+        "B. Web browser",
+        "C. Device driver",
+        "D. Firmware"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does a device driver do?",
+      "options": [
+        "A. Speeds up the internet",
+        "B. Protects against viruses",
+        "C. Lets the OS communicate with hardware",
+        "D. Compresses files"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which tool translates a whole source program into machine code at once?",
+      "options": [
+        "A. Text editor",
+        "B. Debugger",
+        "C. Interpreter",
+        "D. Compiler"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which storage device has no moving parts?",
+      "options": [
+        "A. CD-ROM",
+        "B. HDD",
+        "C. SSD",
+        "D. Floppy disk"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which type of memory loses its data when the power is turned off?",
+      "options": [
+        "A. RAM",
+        "B. Hard disk",
+        "C. USB flash drive",
+        "D. SSD"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is an input device?",
+      "options": [
+        "A. Speaker",
+        "B. Keyboard",
+        "C. Printer",
+        "D. Monitor"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which of these is application software?",
+      "options": [
+        "A. Device driver",
+        "B. BIOS",
+        "C. Microsoft Excel",
+        "D. Linux kernel"
+      ],
+      "answer": "C"
+    }
+  ],
+  "Operating Systems": [
+    {
+      "question": "What is the role of memory management in an OS?",
+      "options": [
+        "A. Designing web pages",
+        "B. Charging the battery",
+        "C. Allocating and tracking memory used by programs",
+        "D. Printing documents"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What does multitasking mean?",
+      "options": [
+        "A. Using several monitors",
+        "B. Installing many programs",
+        "C. Running several tasks at apparently the same time",
+        "D. Having many users"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What does GUI stand for?",
+      "options": [
+        "A. Graphical User Interface",
+        "B. Graphic Utility Image",
+        "C. Global Unit Interface",
+        "D. General User Input"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Who created the Linux kernel?",
+      "options": [
+        "A. Dennis Ritchie",
+        "B. Linus Torvalds",
+        "C. Bill Gates",
+        "D. Steve Jobs"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which OS function organizes how files are stored and retrieved?",
+      "options": [
+        "A. File management",
+        "B. Process scheduling",
+        "C. Memory paging",
+        "D. Device polling"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which command changes the current directory?",
+      "options": [
+        "A. cat",
+        "B. cd",
+        "C. ls",
+        "D. mkdir"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which Linux command lists files in a directory?",
+      "options": [
+        "A. cd",
+        "B. rm",
+        "C. ls",
+        "D. pwd"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which company develops macOS?",
+      "options": [
+        "A. IBM",
+        "B. Microsoft",
+        "C. Apple",
+        "D. Google"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Virtual memory uses part of which device as an extension of RAM?",
+      "options": [
+        "A. Keyboard",
+        "B. Monitor",
+        "C. CPU",
+        "D. Hard disk / SSD"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "What is a thread?",
+      "options": [
+        "A. A network cable",
+        "B. A type of file",
+        "C. A hardware port",
+        "D. The smallest unit of execution inside a process"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which of these is NOT an operating system?",
+      "options": [
+        "A. Ubuntu",
+        "B. iOS",
+        "C. Android",
+        "D. Microsoft Word"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which of these is an operating system?",
+      "options": [
+        "A. Linux",
+        "B. Oracle",
+        "C. Google Chrome",
+        "D. Python"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What is the core part of an operating system called?",
+      "options": [
+        "A. Shell",
+        "B. Driver",
+        "C. Kernel",
+        "D. Compiler"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which scheduling algorithm gives each process a fixed time slice?",
+      "options": [
+        "A. Priority queue",
+        "B. First Come First Served",
+        "C. Round Robin",
+        "D. Shortest Job First"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What is a deadlock?",
+      "options": [
+        "A. A corrupted file",
+        "B. A full hard disk",
+        "C. A computer that is switched off",
+        "D. Processes waiting forever for each other's resources"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which Linux command prints the current working directory?",
+      "options": [
+        "A. pwd",
+        "B. echo",
+        "C. ls",
+        "D. mv"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is a command-line shell on Linux?",
+      "options": [
+        "A. Notepad",
+        "B. Bash",
+        "C. Paint",
+        "D. Excel"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What happens during booting?",
+      "options": [
+        "A. The screen is cleaned",
+        "B. The internet is switched on",
+        "C. The OS is loaded into memory",
+        "D. Files are deleted"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What is a process?",
+      "options": [
+        "A. A type of memory chip",
+        "B. A network cable",
+        "C. A program in execution",
+        "D. A file on disk"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which file system is commonly used by modern Windows?",
+      "options": [
+        "A. APFS",
+        "B. ext4",
+        "C. NTFS",
+        "D. ISO 9660"
+      ],
+      "answer": "C"
+    }
+  ],
+  "Networking": [
+    {
+      "question": "What is the default port for HTTPS?",
+      "options": [
+        "A. 80",
+        "B. 25",
+        "C. 21",
+        "D. 443"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which network covers a very large geographic area?",
+      "options": [
+        "A. PAN",
+        "B. WAN",
+        "C. LAN",
+        "D. Bluetooth"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which statement about TCP is true?",
+      "options": [
+        "A. It works only on Wi-Fi",
+        "B. It is connection-oriented and reliable",
+        "C. It never checks for errors",
+        "D. It is only used for email"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does a firewall do?",
+      "options": [
+        "A. Speeds up downloads",
+        "B. Stores passwords",
+        "C. Cools the CPU",
+        "D. Filters incoming and outgoing network traffic"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "What does LAN stand for?",
+      "options": [
+        "A. Long Area Network",
+        "B. Large Access Node",
+        "C. Linked Address Number",
+        "D. Local Area Network"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which command tests whether another host can be reached?",
+      "options": [
+        "A. ping",
+        "B. format",
+        "C. copy",
+        "D. ls"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "How many bits are in an IPv4 address?",
+      "options": [
+        "A. 16",
+        "B. 32",
+        "C. 128",
+        "D. 64"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does Wi-Fi allow devices to do?",
+      "options": [
+        "A. Connect to a network wirelessly",
+        "B. Charge the battery",
+        "C. Increase RAM",
+        "D. Print faster"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "How many layers does the OSI model have?",
+      "options": [
+        "A. 4",
+        "B. 7",
+        "C. 9",
+        "D. 5"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does a MAC address identify?",
+      "options": [
+        "A. An email",
+        "B. A network interface card",
+        "C. A user's name",
+        "D. A website"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which device connects computers inside a LAN and uses MAC addresses?",
+      "options": [
+        "A. Printer",
+        "B. Modem antenna",
+        "C. Switch",
+        "D. Scanner"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which of these is a valid IPv4 address?",
+      "options": [
+        "A. 192.168.1.1",
+        "B. abc.def.1.1",
+        "C. 192.168.1.300",
+        "D. 192.168.1"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which protocol is mainly used to transfer files?",
+      "options": [
+        "A. ARP",
+        "B. FTP",
+        "C. SMTP",
+        "D. DNS"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which protocol is used to send email?",
+      "options": [
+        "A. HTTP",
+        "B. SSH",
+        "C. FTP",
+        "D. SMTP"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "In which topology are all devices connected to a central switch or hub?",
+      "options": [
+        "A. Ring",
+        "B. Star",
+        "C. Mesh",
+        "D. Bus"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does DNS do?",
+      "options": [
+        "A. Translates domain names to IP addresses",
+        "B. Stores web pages",
+        "C. Blocks viruses",
+        "D. Encrypts files"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What does IP stand for in 'IP address'?",
+      "options": [
+        "A. Input Port",
+        "B. Internal Program",
+        "C. Internet Protocol",
+        "D. Information Packet"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which protocol is the secure version of HTTP?",
+      "options": [
+        "A. SMTP",
+        "B. DNS",
+        "C. FTP",
+        "D. HTTPS"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which device forwards data between different networks?",
+      "options": [
+        "A. Router",
+        "B. Speaker",
+        "C. Monitor",
+        "D. Keyboard"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What does URL stand for?",
+      "options": [
+        "A. Uniform Resource Locator",
+        "B. User Resource Language",
+        "C. Unified Router Line",
+        "D. Universal Radio Link"
+      ],
+      "answer": "A"
+    }
+  ],
+  "Python Programming": [
+    {
+      "question": "What does list(range(3)) produce?",
+      "options": [
+        "A. [1, 2, 3]",
+        "B. [0, 1, 2]",
+        "C. [3]",
+        "D. [0, 1, 2, 3]"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which statement exits a loop immediately?",
+      "options": [
+        "A. stop",
+        "B. exit_loop",
+        "C. pass",
+        "D. break"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which loop is typically used to go through every item in a sequence?",
+      "options": [
+        "A. for",
+        "B. try",
+        "C. if",
+        "D. def"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is a valid variable name?",
+      "options": [
+        "A. 2var",
+        "B. my-var",
+        "C. my_var",
+        "D. my var"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What is the output of 7 // 2?",
+      "options": [
+        "A. 3",
+        "B. 3.5",
+        "C. 2",
+        "D. 4"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "options": [
+        "A. function",
+        "B. func",
+        "C. def",
+        "D. define"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What is type(3.14)?",
+      "options": [
+        "A. int",
+        "B. float",
+        "C. str",
+        "D. double"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What data type does input() always return?",
+      "options": [
+        "A. float",
+        "B. int",
+        "C. str",
+        "D. bool"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "What data type is [1, 2, 3]?",
+      "options": [
+        "A. list",
+        "B. dict",
+        "C. tuple",
+        "D. set"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which method returns all the keys of a dictionary d?",
+      "options": [
+        "A. d.keys()",
+        "B. d.list()",
+        "C. d.getkeys()",
+        "D. d.names()"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these creates a dictionary?",
+      "options": [
+        "A. (1, 2)",
+        "B. {'a': 1}",
+        "C. [1, 2]",
+        "D. 'a'"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What is the output of 10 % 3?",
+      "options": [
+        "A. 0",
+        "B. 1",
+        "C. 3.33",
+        "D. 3"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which of these data types is mutable?",
+      "options": [
+        "A. list",
+        "B. str",
+        "C. int",
+        "D. tuple"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What is the output of 'Hi' * 3?",
+      "options": [
+        "A. Error",
+        "B. HiHiHi",
+        "C. Hi3",
+        "D. Hi Hi Hi"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which symbol starts a single-line comment in Python?",
+      "options": [
+        "A. //",
+        "B. #",
+        "C. /*",
+        "D. --"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What is the output of bool(0)?",
+      "options": [
+        "A. 0",
+        "B. False",
+        "C. None",
+        "D. True"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What is the output of print(2 + 3 * 4)?",
+      "options": [
+        "A. 24",
+        "B. 20",
+        "C. 14",
+        "D. 9"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which keyword means 'else if' in Python?",
+      "options": [
+        "A. elif",
+        "B. otherwise",
+        "C. else if",
+        "D. elseif"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What does len('Python') return?",
+      "options": [
+        "A. 6",
+        "B. 4",
+        "C. 7",
+        "D. 5"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which list method adds an item to the end of the list?",
+      "options": [
+        "A. add()",
+        "B. insert_end()",
+        "C. push()",
+        "D. append()"
+      ],
+      "answer": "D"
+    }
+  ],
+  "Databases": [
+    {
+      "question": "In ACID, what does the 'A' stand for?",
+      "options": [
+        "A. Atomicity",
+        "B. Accuracy",
+        "C. Authorization",
+        "D. Availability"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What does a primary key do?",
+      "options": [
+        "A. Uniquely identifies each row",
+        "B. Deletes duplicates",
+        "C. Sorts the table",
+        "D. Stores a password"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which of these is a NoSQL (document) database?",
+      "options": [
+        "A. PostgreSQL",
+        "B. MySQL",
+        "C. SQLite",
+        "D. MongoDB"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "Which SQL command removes rows from a table?",
+      "options": [
+        "A. SELECT",
+        "B. UPDATE",
+        "C. DELETE",
+        "D. INSERT"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which clause sorts the results of a query?",
+      "options": [
+        "A. ORDER BY",
+        "B. FILTER",
+        "C. GROUP",
+        "D. SORT TO"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "What does SQL stand for?",
+      "options": [
+        "A. Sorted Query List",
+        "B. Structured Query Language",
+        "C. Simple Question Logic",
+        "D. System Query Link"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "What does a JOIN do?",
+      "options": [
+        "A. Backs up data",
+        "B. Deletes a table",
+        "C. Combines rows from two or more tables",
+        "D. Renames a column"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which file-based database is built into Python's standard library?",
+      "options": [
+        "A. MySQL",
+        "B. Oracle",
+        "C. SQLite",
+        "D. MongoDB"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which SQL function counts the number of rows?",
+      "options": [
+        "A. NUMBER()",
+        "B. COUNT()",
+        "C. TOTAL()",
+        "D. SUM()"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which of these is a relational database?",
+      "options": [
+        "A. MongoDB",
+        "B. Redis",
+        "C. Neo4j",
+        "D. MySQL"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "A column in a table is also called a:",
+      "options": [
+        "A. Record",
+        "B. Field",
+        "C. Tuple",
+        "D. Row"
+      ],
+      "answer": "B"
+    },
+    {
+      "question": "Which command deletes an entire table and its structure?",
+      "options": [
+        "A. CLEAR TABLE",
+        "B. REMOVE DATA",
+        "C. DELETE ROW",
+        "D. DROP TABLE"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "What is a foreign key?",
+      "options": [
+        "A. A key that opens the database",
+        "B. An encrypted column",
+        "C. A duplicate primary key",
+        "D. A column that refers to the primary key of another table"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "In a relational table, a single row is also called a:",
+      "options": [
+        "A. Field",
+        "B. Index",
+        "C. Record",
+        "D. Schema"
+      ],
+      "answer": "C"
+    },
+    {
+      "question": "Which SQL command retrieves data from a table?",
+      "options": [
+        "A. SELECT",
+        "B. CREATE",
+        "C. DELETE",
+        "D. INSERT"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which SQL command changes existing data?",
+      "options": [
+        "A. UPDATE",
+        "B. SELECT",
+        "C. CREATE",
+        "D. INSERT"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which SQL command adds a new row to a table?",
+      "options": [
+        "A. SELECT",
+        "B. ALTER",
+        "C. DROP",
+        "D. INSERT"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "What does DBMS stand for?",
+      "options": [
+        "A. Database Management System",
+        "B. Direct Byte Memory Source",
+        "C. Digital Binary Mapping System",
+        "D. Data Backup Memory Storage"
+      ],
+      "answer": "A"
+    },
+    {
+      "question": "Which SQL command creates a new table?",
+      "options": [
+        "A. ADD TABLE",
+        "B. MAKE TABLE",
+        "C. NEW TABLE",
+        "D. CREATE TABLE"
+      ],
+      "answer": "D"
+    },
+    {
+      "question": "What does the WHERE clause do?",
+      "options": [
+        "A. Creates a table",
+        "B. Sorts rows",
+        "C. Filters rows by a condition",
+        "D. Deletes the database"
+      ],
+      "answer": "C"
+    }
+  ]
+}
